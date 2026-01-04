@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Resume</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="./style/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@160..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body data-theme="light">
+    <!-- Theme Switcher -->
+    <div id="theme-switcher">
+      <div
+        class="theme"
+        id="theme-light"
+        data-theme="light"
+        title="Light Mode"
+      ></div>
+      <div
+        class="theme"
+        id="theme-dark"
+        data-theme="dark"
+        title="Dark Mode"
+      ></div>
+    </div>
+
+    <div id="container--main">
+      <!-- Hero Section -->
+      <section class="section--page" id="wrapper--hero">
+        <img
+          src="./images/anonymous mask.png"
+          id="profile-pic"
+          alt="Anonymous User"
+        />
+        <div>
+          <h1 class="user-name">Selvabharathi V</h1>
+
+          <p id="bio">
+            Full Stack Developer |
+            <a href="https://www.behance.net/" target="_blank">Web Designer</a>
+            | <a href="https://leetcode.com/" target="_blank">Coder</a> |
+            <a href="https://www.engineering.com/" target="_blank">Engineer</a>
+          </p>
+
+          <!-- Email Link -->
+          <p id="email">
+            👉
+            <a href="mailto:selvabharathi24108072@ssn.edu.in">
+              selvabharathi24108072@ssn.edu.in
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- Social Links -->
+      <section class="section--page">
+        <div id="social--list">
+          <a href="https://www.linkedin.com/in/selvabharathi7/" target="_blank"
+            >LinkedIn</a
+          >
+          <a href="https://github.com/selvabharathi807" target="_blank"
+            >GitHub</a
+          >
+          <a href="./Resume.pdf" download>Download Resume</a>
+        </div>
+      </section>
+
+      <!-- Skills & Qualifications -->
+      <section class="section--page">
+        <h2>Skills & Qualifications</h2>
+        <ul id="qualifications--list">
+          <li>Full Stack Development</li>
+          <li>Web Design & UI/UX</li>
+        </ul>
+      </section>
+
+      <!-- Tech Stack -->
+      <section class="section--page">
+        <h2>Tech Stack Skills</h2>
+        <div id="wrapper--techstack__items">
+          <div class="card--techstack">
+            <span>Python, JavaScript, NodeJS</span>
+          </div>
+          <div class="card--techstack"><span>Django, Express</span></div>
+          <div class="card--techstack"><span>React</span></div>
+          <div class="card--techstack"><span>MongoDB, MySQL</span></div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section--page">
+        <h2>Projects & Accomplishments</h2>
+
+        <div id="card--project">
+          <a
+            href="https://selvabharathi807.github.io/To-do-list-/"
+            target="_blank"
+          >
+            🏆 To Do List
+          </a>
+        </div>
+
+        <div id="card--project">
+          <a
+            href="https://github.com/selvabharathi807/Registration-form-"
+            target="_blank"
+          >
+            🏆 Registration Form
+          </a>
+        </div>
+
+        <div id="card--project">
+          <a
+            href="https://github.com/selvabharathi807/Library-Management-System"
+            target="_blank"
+          >
+            🏆 Library Management System `</a
+          >
+        </div>
+      </section>
+    </div>
+
+    <!-- Theme Switch JS -->
+    <script src="./themes.js"></script>
+  </body>
+</html>
